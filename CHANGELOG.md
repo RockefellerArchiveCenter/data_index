@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.7](https://github.com/RockefellerArchiveCenter/data_index/compare/v1.0.6...v1.0.7) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([6c24fdd](https://github.com/RockefellerArchiveCenter/data_index/commit/6c24fdd2ae575c226d226a370e3ef97d7f4b797d))
+* **deps:** Scheduled dependency updates ([c7ed102](https://github.com/RockefellerArchiveCenter/data_index/commit/c7ed1023238b9ef8edb4435a276aa6478fe41e26))
+
 ## [1.0.6](https://github.com/RockefellerArchiveCenter/data_index/compare/v1.0.5...v1.0.6) (2026-11-02)
 
 
