@@ -1,6 +1,6 @@
-boto3==1.44.15
+boto3==1.45.11
     # via moto
-botocore==1.44.15
+botocore==1.45.11
     # via
     #   boto3
     #   moto
@@ -13,9 +13,9 @@ cffi==2.1.1
     # via cryptography
 charset-normalizer==3.5.3
     # via requests
-coverage==7.18.0
+coverage==7.18.1
     # via -r tests/test_requirements.in
-cryptography==50.0.2
+cryptography==51.0.1
     # via moto
 elasticsearch==7.17.13
     # via
@@ -26,7 +26,7 @@ elasticsearch-dsl==7.4.1
     # via
     #   -r tests/test_requirements.in
     #   rac-es
-idna==3.20
+idna==3.22
     # via requests
 iniconfig==2.3.1
     # via pytest
@@ -36,7 +36,7 @@ jmespath==1.1.0
     #   botocore
 markupsafe==3.0.4
     # via werkzeug
-moto==5.2.6
+moto==5.2.7
     # via -r tests/test_requirements.in
 packaging==26.4
     # via pytest
@@ -44,17 +44,17 @@ pluggy==1.7.0
     # via pytest
 pycparser==3.12
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via pytest
 pytest==9.2.0
     # via -r tests/test_requirements.in
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
     # via
     #   botocore
     #   elasticsearch-dsl
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via responses
-rac-es==1.1.8
+rac-es==1.1.9
     # via -r tests/test_requirements.in
 requests==2.34.2
     # via
@@ -62,13 +62,13 @@ requests==2.34.2
     #   responses
 responses==0.26.3
     # via moto
-s3transfer==0.19.3
+s3transfer==0.19.5
     # via boto3
 six==1.17.0
-    # via
-    #   elasticsearch-dsl
-    #   python-dateutil
-urllib3==2.8.0
+    # via elasticsearch-dsl
+tzdata==2026.6
+    # via python-dateutil
+urllib3==2.8.1
     # via
     #   botocore
     #   elasticsearch
@@ -76,5 +76,5 @@ urllib3==2.8.0
     #   responses
 werkzeug==3.1.9
     # via moto
-xmltodict==1.0.4
+xmltodict==1.1.1
     # via moto
